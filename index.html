@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TPACK-model | SAM Digitale didactiek</title>
+<style>
+  :root {
+    --sam-blue-dark: #0B3C6E;
+    --sam-blue: #0D5FA6;
+    --sam-blue-mid: #1E7FCC;
+    --sam-blue-light: #E5F1FB;
+    --sam-blue-pale: #F3F8FD;
+    --text-primary: #1A2733;
+    --text-secondary: #4C5B6B;
+    --border: #D6E4F0;
+    --card-bg: #FFFFFF;
+    --font-sans: 'Segoe UI', Roboto, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    color: var(--text-primary);
+    background: var(--sam-blue-pale);
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(135deg, var(--sam-blue-dark), var(--sam-blue));
+    color: #fff;
+    padding: 28px 24px;
+  }
+  header .inner {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .logo-badge {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 600;
+  }
+  header p {
+    margin: 4px 0 0;
+    font-size: 14px;
+    color: #CFE3F5;
+  }
+  main {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }
+  .intro {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin-bottom: 28px;
+  }
+  .intro h2 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    color: var(--sam-blue-dark);
+  }
+  .intro p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 15px;
+  }
+  .diagram-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 2px 10px rgba(11,60,110,0.06);
+  }
+  svg { display: block; width: 100%; height: auto; }
+  .hint {
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-top: 4px;
+  }
+  #panel {
+    margin-top: 20px;
+    padding: 18px 22px;
+    background: var(--sam-blue-light);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--sam-blue);
+    border-radius: 10px;
+    min-height: 100px;
+    transition: background 0.2s ease;
+  }
+  #panel-title {
+    font-weight: 600;
+    font-size: 17px;
+    margin: 0 0 8px;
+    color: var(--sam-blue-dark);
+  }
+  #panel-body {
+    font-size: 14.5px;
+    color: var(--text-secondary);
+    margin: 0 0 10px;
+  }
+  #panel-examples {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+    color: var(--text-primary);
+  }
+  #panel-examples li {
+    margin-bottom: 4px;
+  }
+  footer {
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-secondary);
+    padding: 24px;
+  }
+  footer strong { color: var(--sam-blue-dark); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <div class="logo-badge">SAM</div>
+    <div>
+      <h1>Digitale didactiek Hoe? Zo!</h1>
+      <p>Het TPACK-model &mdash; interactief, met voorbeelden voor het secundair onderwijs</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="intro">
+    <h2>Wat is TPACK?</h2>
+    <p>Het TPACK-model toont hoe drie kennisdomeinen samenkomen bij het effectief inzetten van technologie in de les: technologische kennis, pedagogische kennis en inhoudelijke (vak)kennis. Klik hieronder op een van de gebieden in het diagram voor uitleg en enkele eenvoudige voorbeelden.</p>
+  </div>
+
+  <div class="diagram-card">
+    <svg viewBox="0 0 680 460" role="img" aria-label="Interactief TPACK-model">
+      <title>TPACK-model</title>
+      <desc>Venn-diagram met drie overlappende cirkels: Technologie, Pedagogie en Inhoud, met hun onderlinge overlappingen en de kern TPACK.</desc>
+
+      <circle cx="340" cy="190" r="120" fill="#1E7FCC" fill-opacity="0.35" stroke="#0D5FA6" stroke-width="1" pointer-events="none"/>
+      <circle cx="270" cy="300" r="120" fill="#0B3C6E" fill-opacity="0.28" stroke="#0B3C6E" stroke-width="1" pointer-events="none"/>
+      <circle cx="410" cy="300" r="120" fill="#5AA9E6" fill-opacity="0.35" stroke="#1E7FCC" stroke-width="1" pointer-events="none"/>
+
+      <circle id="hit-T" cx="340" cy="150" r="34" fill="#000" fill-opacity="0.001" pointer-events="all" style="cursor:pointer"/>
+      <text x="340" y="145" text-anchor="middle" dominant-baseline="central" pointer-events="none" style="font-size:14px; font-weight:600; fill:#0B2E52;">Technologie</text>
+      <text x="340" y="163" text-anchor="middle" dominant-baseline="central" pointer-events="none" style="font-size:12px; fill:#3F5C78;">TK</text>
+
+      <circle id="hit-P" cx="230" cy="321" r="34" fill="#000" fill-opacity="0.001" pointer-events="all" style="cursor:pointer"/>
+      <text x="230" y="316" text-anchor="middle" dominant-baseline="central" pointer-events="none" style="font-size:14px; font-weight:600; fill:#fff;">Pedagogie</text>
+      <text x="230" y="334" text-anchor="middle" dominant-baseline="central" pointer-events="none" style="font-size:12px; fill:#D6E4F0;">PK</text>
+
+      <circle id="hit-C" cx="450" cy="321" r="34" fill="#000" fill-opacity="0.001" pointer-events="all" style="cursor:pointer"/>
+      <text x="450" y="316" text-anchor="middle" dominant-baseline="central" pointer-events="none" style="font-size:14px; font-weight:600; fill:#0B2E52;">Inhoud</text>
+      <text x="450" y="334" text-anchor="middle" dominant-baseline="central" pointer-events="none" style="font-size:12px; fill:#3F5C78;">CK</text>
+
+      <circle id="hit-TP" cx="255" cy="215" r="26" fill="#000" fill-opacity="0.001" pointer-events="all" style="cursor:pointer"/>
+      <text x="255" y="212" text-anchor="middle" dominant-baseline="central" pointer-events="none" style="font-size:12px; font-weight:600; fill:#0B2E52;">TPK</text>
+
+      <circle id="hit-TC" cx="425" cy="215" r="26" fill="#000" fill-opacity="0.001" pointer-events="all" style="cursor:pointer"/>
+      <text x="425" y="212" text-anchor="middle" dominant-baseline="central" pointer-events="none" style="font-size:12px; font-weight:600; fill:#0B2E52;">TCK</text>
+
+      <circle id="hit-PC" cx="340" cy="360" r="26" fill="#000" fill-opacity="0.001" pointer-events="all" style="cursor:pointer"/>
+      <text x="340" y="357" text-anchor="middle" dominant-baseline="central" pointer-events="none" style="font-size:12px; font-weight:600; fill:#fff;">PCK</text>
+
+      <circle id="hit-TPACK" cx="340" cy="275" r="32" fill="#000" fill-opacity="0.001" pointer-events="all" style="cursor:pointer"/>
+      <text x="340" y="272" text-anchor="middle" dominant-baseline="central" pointer-events="none" style="font-size:14px; font-weight:700; fill:#fff;">TPACK</text>
+    </svg>
+    <p class="hint">Klik op een gebied van het diagram</p>
+
+    <div id="panel">
+      <p id="panel-title">Technologische kennis (TK)</p>
+      <p id="panel-body">Kennis over digitale hulpmiddelen zelf, los van vak of didactiek.</p>
+      <ul id="panel-examples"></ul>
+    </div>
+  </div>
+
+  <footer>
+    Een lesmateriaal binnen <strong>Digitale didactiek Hoe? Zo!</strong> &mdash; SAM Scholengroep
+  </footer>
+</main>
+
+<script>
+  const data = {
+    T: ["Technologische kennis (TK)", "Kennis over digitale hulpmiddelen zelf, los van vak of didactiek.", [
+      "Weten hoe je inlogt op Smartschool en er bestanden deelt.",
+      "Een tekstverwerker of PowerPoint kunnen gebruiken.",
+      "Een filmpje opzoeken en afspelen op het digitaal bord."
+    ]],
+    P: ["Pedagogische kennis (PK)", "Kennis over hoe je lesgeeft, ongeacht vak of technologie.", [
+      "Weten hoe je een les in duidelijke stappen opbouwt.",
+      "Leerlingen in groepjes laten samenwerken.",
+      "Een klasgesprek leiden en iedereen aan het woord laten."
+    ]],
+    C: ["Inhoudelijke kennis (CK)", "Kennis over de leerstof van een vak.", [
+      "De regels van de Franse werkwoordvervoeging kennen.",
+      "Weten hoe je een vergelijking oplost bij wiskunde.",
+      "De belangrijkste gebeurtenissen van WOI kennen bij geschiedenis."
+    ]],
+    TP: ["Technologisch-pedagogische kennis (TPK)", "Weten hoe technologie het lesgeven kan ondersteunen, los van een specifiek vak.", [
+      "Een Kahoot-quiz maken om een les af te sluiten.",
+      "Een gedeeld document gebruiken om samen aantekeningen te maken.",
+      "Een korte peiling houden via Mentimeter tijdens de les."
+    ]],
+    TC: ["Technologisch-inhoudelijke kennis (TCK)", "Weten welke technologie het best past bij een specifieke leerinhoud.", [
+      "GeoGebra gebruiken om grafieken te tekenen bij wiskunde.",
+      "Een taal-app zoals Duolingo inzetten om woordenschat te oefenen.",
+      "Een simulatie van de hartslag bekijken bij biologie."
+    ]],
+    PC: ["Pedagogisch-inhoudelijke kennis (PCK)", "Weten hoe je een specifiek vak het best aanbrengt, zonder technologie.", [
+      "Breuken eerst visueel aanbrengen voor je de regels uitlegt.",
+      "De juiste voorbeelden kiezen om een moeilijk begrip uit te leggen.",
+      "Een stappenplan gebruiken om een opstel te leren schrijven."
+    ]],
+    TPACK: ["TPACK: het geheel", "De doordachte samensmelting van technologie, pedagogiek en inhoud.", [
+      "Leerlingen laten experimenteren met een natuurkundesimulatie, begeleid met onderzoekende vragen over elektriciteit.",
+      "Een digitale escape room bouwen die zowel de leerstof toetst als samenwerking stimuleert.",
+      "Een online quizspel gebruiken om historische feiten actief te herhalen."
+    ]]
+  };
+
+  function pick(key) {
+    const entry = data[key];
+    if (!entry) return;
+    const [title, def, examples] = entry;
+    document.getElementById('panel-title').textContent = title;
+    document.getElementById('panel-body').textContent = def;
+    const list = document.getElementById('panel-examples');
+    list.innerHTML = '';
+    examples.forEach(function(ex) {
+      const li = document.createElement('li');
+      li.textContent = ex;
+      list.appendChild(li);
+    });
+  }
+
+  Object.keys(data).forEach(function(key) {
+    const el = document.getElementById('hit-' + key);
+    if (el) {
+      el.addEventListener('click', function() { pick(key); });
+    }
+  });
+
+  pick('T');
+</script>
+
+</body>
+</html>
